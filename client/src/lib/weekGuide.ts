@@ -126,11 +126,11 @@ export const WEEK_GUIDE: WeekGuide[] = [
   },
   {
     wk: 14, title: 'Deload', block: 'Deload', dates: '30. 11.–6. 12.', mode: 'deload',
-    focus: 'Deload. Ve čtvrtek jen tah 215×1.',
-    why: 'Deload na tvoje přání. Tah 3. 12. jen jeden single 215, bench a dřep lehce na 5 opakování. Trojky začínají 7. 12.',
+    focus: 'Po 30. 11. bench 115×3×3 (odjeto), od čtvrtka deload: tah jen 215×1.',
+    why: 'Pondělí 30. 11. jsi odjel ještě podle původního plánu – bench 115×3×3 + 105×6×2. Od čtvrtka deload: tah 3. 12. jen jeden single 215, v neděli dřep lehce na 5 opakování. Trojky začínají 7. 12.',
     points: ['Ve čtvrtek jen 215×1 a nic dalšího na tah.', 'Doplňky jen lehce.', 'Spánek a jídlo – za týden začínají trojky.'],
     rotation: [{ slot: 'Nohy – doplněk', value: 'Leg press' }, { slot: 'Dřep – variace', value: 'Pauzový dřep (2 s)' }, { slot: 'Bench – variace', value: 'Pin press / Spoto' }, { slot: 'Triceps (místo dipů)', value: 'Skull crusher / JM press' }, { slot: 'Veslování', value: 'Pendlay row' }, { slot: 'Pull-up úchop', value: 'úzko/podhmat · široko' }, { slot: 'Biceps', value: 'EZ osa · kladívkový' }, { slot: 'Hamstringy', value: 'Nordic curl' }],
-    main: [{ lift: 'Bench (Po)', text: '95×5 (Deload) → 95×5 (Deload) → 95×5 (Deload)' }, { lift: 'Mrtvý tah (Čt)', text: '215×1 (Single)' }, { lift: 'Dřep (Ne)', text: '140×5 (Deload) → 140×5 (Deload) → 140×5 (Deload)' }],
+    main: [{ lift: 'Bench (Po)', text: '115×3 (TOP) → 115×3 (TOP) → 115×3 (TOP) → 105×6 (Back-off) → 105×6 (Back-off)' }, { lift: 'Mrtvý tah (Čt)', text: '215×1 (Single)' }, { lift: 'Dřep (Ne)', text: '140×5 (Deload) → 140×5 (Deload) → 140×5 (Deload)' }],
     cardio: 'St ráno běh podle půlmaratonského plánu (COROS, HM T5 A), večer HIIT. So HIIT – když nevyjde, volný běh v Z2.', rpe: 'Vše RPE 6, tah single RPE 8.',
   },
   {
