@@ -79,9 +79,11 @@ export default function Plan({ workoutData }: Props) {
             <span>·</span>
             <span>W12 Taper</span>
             <span>·</span>
-            <span>W13–17 Prosinec</span>
+            <span>W13–18 Prosinec</span>
             <span>·</span>
-            <span>W18 Test</span>
+            <span>W19 Půlmaraton</span>
+            <span>·</span>
+            <span>W20 Test</span>
             <span>·</span>
             <span>W13 Test</span>
           </>

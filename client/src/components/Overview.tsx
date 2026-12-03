@@ -694,7 +694,7 @@ export default function Overview({ workoutData, onNavigate }: Props) {
               {currentWeek.description}
             </p>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', borderTop: '1px solid var(--gd-line)' }}>
-              {[['W1–4', 'Akumulace'], ['W5–8', 'Síla'], ['W9–12', 'Intenzif.'], ['W13–18', 'Prosinec / Test']].map(([w, label], i) => {
+              {[['W1–4', 'Akumulace'], ['W5–8', 'Síla'], ['W9–12', 'Intenzif.'], ['W13–20', 'Prosinec / Test']].map(([w, label], i) => {
                 const on = currentWeek.number <= 4 ? i === 0 : currentWeek.number <= 8 ? i === 1 : currentWeek.number <= 12 ? i === 2 : i === 3;
                 return (
                   <div key={w} style={{
