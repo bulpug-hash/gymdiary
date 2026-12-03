@@ -574,7 +574,7 @@ Ověřeno vyvoláním skutečného pádu: napočítala 366 záznamů a vyrobila 
 
 ## 5. Tréninkový plán — Podzim 2026 v5.2
 
-18 týdnů, **31. 8. 2026 – 3. 1. 2027**, týdny pondělí–neděle. T13–T18 přidány 26. 11. 2026 (test posunut o měsíc); jejich předepsané série generuje funkce pod `PLANNED_RECORDS`.
+20 týdnů, **31. 8. 2026 – 17. 1. 2027**, týdny pondělí–neděle. T13–T20 přidány 26. 11. a upraveny 3. 12. 2026; jejich předepsané série generuje funkce pod `PLANNED_RECORDS`.
 
 | Blok | Týdny | Zaměření |
 |---|---|---|
@@ -583,9 +583,10 @@ Ověřeno vyvoláním skutečného pádu: napočítala 366 záznamů a vyrobila 
 | C — Intenzifikace | T9–T11 | dvojky/single na top, objemové back-offy |
 | Taper | T12 | ostrost, minimum objemu |
 | Most | T13 | test posunut, bench 120×1 bez tlačení, trojky |
-| Prosinec — těžké trojky | T14–T16 | bench 115→120×3, tah 215→225×3 + 230×1, dřep 172,5→185×3 |
-| Taper (Vánoce) | T17 | bench 122,5×3, dřep 2. týden 185×3, tah taper |
-| Test maxim | T18 | 28. 12. bench 125×3 · 31. 12. tah 230 · 3. 1. dřep 190 |
+| Deload | T14 | Čt 3. 12. jen tah 215×1, bench/dřep lehce |
+| Prosinec — těžké trojky | T15–T18 | bench 115→122,5×3, tah 215→225×3 + 230×1, dřep 172,5→2× 185×3; stejné doplňky jako T9–T12, žádné bloky/výdrže/walkouty |
+| Půlmaraton | T19 | Ne 10. 1. závod, silově jen openery |
+| Test maxim | T20 | 11. 1. bench 125×3 · 14. 1. tah 230 · 17. 1. dřep 190 |
 
 **Týdenní split (od 1. 9. 2026, na jeho žádost):**
 Po = DŘEP · **Út = VOLNO** · St = BĚH ráno + HIIT večer · Čt = MRTVÝ TAH ·
