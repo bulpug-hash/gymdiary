@@ -875,7 +875,6 @@ const NP_DREP: [string,string,string,'lower'|'upper'|'fullbody',string] = ['sund
 const NP_BENCH: [string,string,string,'lower'|'upper'|'fullbody',string] = ['monday','Pondělí','Po','upper','BENCH – tlak. Bench vlnou + variace na prsa + triceps (bez dipů) + pull-up (biceps) + biceps + core. Horní půlka, takže včerejší dřep nevadí.'];
 const NP_DREP_PO: [string,string,string,'lower'|'upper'|'fullbody',string] = ['monday','Pondělí','Po','lower','DŘEP – nohy (od 14. 12. v pondělí). Dřep vlnou + sekundární dřep + leg press + core. 3 dny před tahem, ten drž čerstvý.'];
 const NP_BENCH_NE: [string,string,string,'lower'|'upper'|'fullbody',string] = ['sunday','Neděle','Ne','upper','PŘIPOMÍNKA: VEZMI SI BOTY NA BENCH. BENCH – tlak (od 20. 12. v neděli). Bench vlnou + variace na prsa + triceps (bez dipů) + pull-up (biceps) + biceps + core. Den po sobotní HIIT – horní půlka, nohy nevadí.'];
-const NP_BENCH_TEST: [string,string,string,'lower'|'upper'|'fullbody',string] = ['monday','Pondělí','Po','upper','PŘIPOMÍNKA: VEZMI SI BOTY NA BENCH. BENCH – test maxim. Den po půlmaratonu, nohy nepotřebuješ.'];
 const NP_TAH: [string,string,string,'lower'|'upper'|'fullbody',string] = ['thursday','Čtvrtek','Čt','fullbody','MRTVÝ TAH – tah/posterior. Tah vlnou + veslování + pull-up (záda) + biceps + hamstringy + core. 4 dny po nedělním dřepu.'];
 const npWedHiit = (): WorkoutDay => ({ key: 'wednesday', label: 'Středa', labelShort: 'St', type: 'hiit', description: 'Ráno BĚH podle běžeckého plánu, večer HIIT – skupinová lekce. Den před tahem: ranní běh drž kontrolovaně, ždímačka je HIIT.', exercises: [{ id: 'hiit-wed', name: 'HIIT – Skupinová lekce', nameShort: 'HIIT', category: 'run', targetSets: '1', targetReps: '~45–60 min', note: 'Po: rychlé sacharidy okamžitě (AMPK/mTOR interference).' }] });
 const npSatHiit = (): WorkoutDay => ({ key: 'saturday', label: 'Sobota', labelShort: 'So', type: 'hiit', description: 'HIIT – skupinová lekce. Pevná lekce, 2 dny po tahu a den před nedělním dřepem. Když nevyjde, přepni na běh: volný běh v Z2 podle plánu.', exercises: [{ id: 'hiit-sat', name: 'HIIT – Skupinová lekce', nameShort: 'HIIT', category: 'run', targetSets: '1', targetReps: '~45–60 min', note: 'Regenerace zadního řetězce.' }] });
@@ -1291,7 +1290,7 @@ const np12: Week = {
 };
 
 // ===== Prosinec 2026 – měsíc na těžké váhy (přidáno 26. 11. 2026) =====
-// 3. 12.: T14 deload (jen tah 215×1), trojky T15–T18, T19 půlmaraton 10. 1., test T20 (11.–17. 1. 2027). Cíle: bench 125×3, dřep 185×3 dva týdny → 190, tah 230.
+// 3. 12.: T14 deload (jen tah 215×1), trojky T15–T18, T19 openery (půlmaraton zrušen 9. 12.), test T20 (11.–17. 1. 2027). Cíle: bench 125×3, dřep 185×3 dva týdny → 190, tah 230.
 const np13: Week = {
   number: 13, label: 'W13 – Most do prosince', dateFrom: '2026-11-23', dateTo: '2026-11-29',
   phase: 'Blok D — Most', phaseKey: 'phase3',
@@ -1484,37 +1483,39 @@ const np18: Week = {
 };
 
 const np19: Week = {
-  number: 19, label: 'W19 – Půlmaraton', dateFrom: '2027-01-04', dateTo: '2027-01-10',
+  number: 19, label: 'W19 – Openery', dateFrom: '2027-01-04', dateTo: '2027-01-10',
   phase: 'Taper', phaseKey: 'phase4',
-  description: 'Týden půlmaratonu (Ne 10. 1.). Silově jen opener dřepu (Po) a tahu (Čt), bench byl v neděli 3. 1. Neděle = závod, žádná silovka.',
+  description: 'Týden před testem. Jen openery a lehce, nic do únavy. (Půlmaraton 10. 1. zrušen 9. 12. – poběží se až v hypertrofní fázi.)',
   days: [
-    { key: 'sunday', label: 'Neděle', labelShort: 'Ne', type: 'rest', description: 'PŮLMARATON 10. 1. 2027 – cíl 1:49:00 (5:10/km). Žádná silovka.', exercises: [] },
-    npStrength(['monday','Pondělí','Po','lower','NOHY – jen opener dřepu. Bench byl včera (Ne 3. 1.), další až test Po 11. 1.'], [
-      { id: 'squat', name: 'Back Squat (Low Bar)', nameShort: 'Back Squat', category: 'main', setPlan: [{ label: 'Opener', weight: '170', reps: '1', rpe: '7' }, { label: 'Opener', weight: '170', reps: '1', rpe: '7' }], targetSets: '2', targetReps: '1/1', targetWeight: '170/170 kg', rpe: '7', note: 'Jen pro pocit váhy na zádech. V neděli je půlmaraton. Postup: 170×1 (Opener) → 170×1 (Opener)' },
-      { id: 'pullup', name: 'Weighted pull-up (podhmat úzko – BICEPS)', category: 'accessory', targetSets: '2', targetReps: '5', note: 'Pull-up #1 – biceps.' },
+    npStrength(['monday','Pondělí','Po','lower','NOHY – jen opener dřepu. Test dřepu příští pondělí 11. 1.'], [
+      { id: 'squat', name: 'Back Squat (Low Bar)', nameShort: 'Back Squat', category: 'main', setPlan: [{ label: 'Opener', weight: '170', reps: '1', rpe: '7' }, { label: 'Opener', weight: '170', reps: '1', rpe: '7' }], targetSets: '2', targetReps: '1/1', targetWeight: '170/170 kg', rpe: '7', note: 'Jen pro pocit váhy na zádech. Postup: 170×1 (Opener) → 170×1 (Opener)' },
+      { id: 'pause-squat', name: 'Pauzový dřep (2 s) — variace', category: 'accessory', targetSets: '2', targetReps: '3', targetWeight: '140', note: 'Technika v díře, lehce.' },
       { id: 'ab-wheel', name: 'Ab wheel / hanging leg raise', category: 'core', targetSets: '3', targetReps: '10–12', note: 'Břicho.' },
     ]),
     npWedHiit(),
     npTueRest(),
     npStrength(NP_TAH, [
-      { id: 'deadlift', name: 'Deadlift (Konvenční)', nameShort: 'Deadlift', category: 'main', setPlan: [{ label: 'Opener', weight: '200', reps: '1', rpe: '6' }, { label: 'Lehce', weight: '180', reps: '2', rpe: '6' }], targetSets: '2', targetReps: '1/2', targetWeight: '200/180 kg', rpe: '6', note: '3 dny před půlmaratonem – jen pro pocit. Postup: 200×1 (Opener) → 180×2 (Lehce)' },
+      { id: 'deadlift', name: 'Deadlift (Konvenční)', nameShort: 'Deadlift', category: 'main', setPlan: [{ label: 'Opener', weight: '200', reps: '1', rpe: '6' }, { label: 'Lehce', weight: '180', reps: '2', rpe: '6' }], targetSets: '2', targetReps: '1/2', targetWeight: '200/180 kg', rpe: '6', note: 'Týden před testem – jen pro pocit. Postup: 200×1 (Opener) → 180×2 (Lehce)' },
+      { id: 'pullup-back', name: 'Weighted pull-up (nadhmat široko – ZÁDA)', category: 'accessory', targetSets: '2', targetReps: '5', note: 'Pull-up #2 – záda.' },
       { id: 'ab-wheel-dl', name: 'Ab wheel / hanging leg raise', category: 'core', targetSets: '2', targetReps: '10–12', note: 'Břicho.' },
     ]),
     npSatHiit(),
     npFriRest(),
+    npStrength(NP_BENCH_NE, [
+      { id: 'bench', name: 'Bench Press (Comp.)', nameShort: 'Bench Press', category: 'main', setPlan: [{ label: 'Opener', weight: '112.5', reps: '1', rpe: '7' }, { label: 'Lehce', weight: '105', reps: '3', rpe: '6' }, { label: 'Lehce', weight: '105', reps: '3', rpe: '6' }], targetSets: '3', targetReps: '1/3/3', targetWeight: '112.5/105/105 kg', rpe: '7', note: 'Openery, nic těžkého. Test benche příští neděli 17. 1. Postup: 112.5×1 (Opener) → 105×3 (Lehce) → 105×3 (Lehce)' },
+      { id: 'pullup', name: 'Weighted pull-up (podhmat úzko – BICEPS)', category: 'accessory', targetSets: '2', targetReps: '5', note: 'Pull-up #1 – biceps.' },
+      { id: 'ab-wheel', name: 'Ab wheel / hanging leg raise', category: 'core', targetSets: '3', targetReps: '10–12', note: 'Břicho.' },
+    ]),
   ],
 };
 
 const np20: Week = {
   number: 20, label: 'W20 – TEST MAXIM', dateFrom: '2027-01-11', dateTo: '2027-01-17',
   phase: 'TEST MAXIM', phaseKey: 'phase4',
-  description: 'Test: Po 11. 1. bench 125×3, Čt 14. 1. tah 230 (240), Ne 17. 1. dřep 190. Tři pokusy, pauza 5–8 min.',
+  description: 'Test: Po 11. 1. dřep 190, Čt 14. 1. tah 230 (240), Ne 17. 1. bench 125×3 (vezmi boty). Tři pokusy, pauza 5–8 min. Pak konec silového bloku → hypertrofie + kickbox + půlmaraton.',
   days: [
-    npStrength(NP_DREP, [
-      { id: 'squat', name: 'Back Squat (Low Bar)', nameShort: 'Back Squat', category: 'main', setPlan: [{ label: 'Rozjezd', weight: '150', reps: '1' }, { label: 'Rozjezd', weight: '170', reps: '1' }, { label: 'Opener', weight: '180', reps: '1' }, { label: 'CÍL', weight: '190', reps: '1' }], targetSets: '4', targetReps: '1/1/1/1', targetWeight: '150/170/180/190 kg', rpe: '', note: 'TEST 190 – jen když 185×3 vyšlo oba týdny. Týden po půlmaratonu. Postup: 150×1 (Rozjezd) → 170×1 (Rozjezd) → 180×1 (Opener) → 190×1 (CÍL)' },
-    ]),
-    npStrength(NP_BENCH_TEST, [
-      { id: 'bench', name: 'Bench Press (Comp.)', nameShort: 'Bench Press', category: 'main', setPlan: [{ label: 'Rozjezd', weight: '100', reps: '3' }, { label: 'Rozjezd', weight: '112.5', reps: '1' }, { label: 'Rozjezd', weight: '120', reps: '1' }, { label: 'CÍL', weight: '125', reps: '3' }], targetSets: '4', targetReps: '3/1/1/3', targetWeight: '100/112.5/120/125 kg', rpe: '', note: 'TEST 125×3. Postup: 100×3 (Rozjezd) → 112.5×1 (Rozjezd) → 120×1 (Rozjezd) → 125×3 (CÍL)' },
+    npStrength(NP_DREP_PO, [
+      { id: 'squat', name: 'Back Squat (Low Bar)', nameShort: 'Back Squat', category: 'main', setPlan: [{ label: 'Rozjezd', weight: '150', reps: '1' }, { label: 'Rozjezd', weight: '170', reps: '1' }, { label: 'Opener', weight: '180', reps: '1' }, { label: 'CÍL', weight: '190', reps: '1' }], targetSets: '4', targetReps: '1/1/1/1', targetWeight: '150/170/180/190 kg', rpe: '', note: 'TEST 190 – jen když 185×3 vyšlo oba týdny. Postup: 150×1 (Rozjezd) → 170×1 (Rozjezd) → 180×1 (Opener) → 190×1 (CÍL)' },
     ]),
     npWedHiit(),
     npTueRest(),
@@ -1523,6 +1524,9 @@ const np20: Week = {
     ]),
     npSatHiit(),
     npFriRest(),
+    npStrength(['sunday','Neděle','Ne','upper','PŘIPOMÍNKA: VEZMI SI BOTY NA BENCH. BENCH – test maxim.'], [
+      { id: 'bench', name: 'Bench Press (Comp.)', nameShort: 'Bench Press', category: 'main', setPlan: [{ label: 'Rozjezd', weight: '100', reps: '3' }, { label: 'Rozjezd', weight: '112.5', reps: '1' }, { label: 'Rozjezd', weight: '120', reps: '1' }, { label: 'CÍL', weight: '125', reps: '3' }], targetSets: '4', targetReps: '3/1/1/3', targetWeight: '100/112.5/120/125 kg', rpe: '', note: 'TEST 125×3. Postup: 100×3 (Rozjezd) → 112.5×1 (Rozjezd) → 120×1 (Rozjezd) → 125×3 (CÍL)' },
+    ]),
   ],
 };
 
