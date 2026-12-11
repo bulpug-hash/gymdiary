@@ -1290,7 +1290,7 @@ const np12: Week = {
 };
 
 // ===== Prosinec 2026 – měsíc na těžké váhy (přidáno 26. 11. 2026) =====
-// 3. 12.: T14 deload (jen tah 215×1), trojky T15–T18, T19 openery (půlmaraton zrušen 9. 12.), test T20 (11.–17. 1. 2027). Cíle: bench 125×3, dřep 185×3 dva týdny → 190, tah 230.
+// 3. 12.: T14 deload (jen tah 215×1), trojky T15–T18, T19 openery (půlmaraton přesunut na 20. 3. 2027, běhy St + bonus So v COROSu), test T20 (11.–17. 1. 2027). Cíle: bench 125×3, dřep 185×3 dva týdny → 190, tah 230.
 const np13: Week = {
   number: 13, label: 'W13 – Most do prosince', dateFrom: '2026-11-23', dateTo: '2026-11-29',
   phase: 'Blok D — Most', phaseKey: 'phase3',
@@ -1485,7 +1485,7 @@ const np18: Week = {
 const np19: Week = {
   number: 19, label: 'W19 – Openery', dateFrom: '2027-01-04', dateTo: '2027-01-10',
   phase: 'Taper', phaseKey: 'phase4',
-  description: 'Týden před testem. Jen openery a lehce, nic do únavy. (Půlmaraton 10. 1. zrušen 9. 12. – poběží se až v hypertrofní fázi.)',
+  description: 'Týden před testem. Jen openery a lehce, nic do únavy. Běh dál ve středu + bonus v sobotu (v COROSu). Půlmaraton přesunut na březen – So 20. 3. 2027.',
   days: [
     npStrength(['monday','Pondělí','Po','lower','NOHY – jen opener dřepu. Test dřepu příští pondělí 11. 1.'], [
       { id: 'squat', name: 'Back Squat (Low Bar)', nameShort: 'Back Squat', category: 'main', setPlan: [{ label: 'Opener', weight: '170', reps: '1', rpe: '7' }, { label: 'Opener', weight: '170', reps: '1', rpe: '7' }], targetSets: '2', targetReps: '1/1', targetWeight: '170/170 kg', rpe: '7', note: 'Jen pro pocit váhy na zádech. Postup: 170×1 (Opener) → 170×1 (Opener)' },
@@ -1512,7 +1512,7 @@ const np19: Week = {
 const np20: Week = {
   number: 20, label: 'W20 – TEST MAXIM', dateFrom: '2027-01-11', dateTo: '2027-01-17',
   phase: 'TEST MAXIM', phaseKey: 'phase4',
-  description: 'Test: Po 11. 1. dřep 190, Čt 14. 1. tah 230 (240), Ne 17. 1. bench 125×3 (vezmi boty). Tři pokusy, pauza 5–8 min. Pak konec silového bloku → hypertrofie + kickbox + půlmaraton.',
+  description: 'Test: Po 11. 1. dřep 190, Čt 14. 1. tah 230 (240), Ne 17. 1. bench 125×3 (vezmi boty). Tři pokusy, pauza 5–8 min. Pak konec silového bloku → hypertrofie + kickbox. Běh St + bonus So dál, půlmaraton So 20. 3. 2027.',
   days: [
     npStrength(NP_DREP_PO, [
       { id: 'squat', name: 'Back Squat (Low Bar)', nameShort: 'Back Squat', category: 'main', setPlan: [{ label: 'Rozjezd', weight: '150', reps: '1' }, { label: 'Rozjezd', weight: '170', reps: '1' }, { label: 'Opener', weight: '180', reps: '1' }, { label: 'CÍL', weight: '190', reps: '1' }], targetSets: '4', targetReps: '1/1/1/1', targetWeight: '150/170/180/190 kg', rpe: '', note: 'TEST 190 – jen když 185×3 vyšlo oba týdny. Postup: 150×1 (Rozjezd) → 170×1 (Rozjezd) → 180×1 (Opener) → 190×1 (CÍL)' },
